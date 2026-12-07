@@ -1,5 +1,3 @@
-# CSE475_Fall2026_Group-06
-
 # CSE475 Fall2026 Group 06
 
 **CSE475 — Machine Learning · Final Project: Transformer-Based Text Classification**
