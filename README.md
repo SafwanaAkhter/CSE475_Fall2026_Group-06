@@ -2,7 +2,7 @@
 
 **CSE475 — Machine Learning · Final Project: Transformer-Based Text Classification**
 Department of Computer Science and Engineering, East West University, Dhaka
-Instructor: Dr. Mohammad Rifat Ahmmad Rashid · Course section: `<add section>`
+Instructor: Dr. Mohammad Rifat Ahmmad Rashid · Course section: 3
 
 ## 1. Group details — Group 06
 
